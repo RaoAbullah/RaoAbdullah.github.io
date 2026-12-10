@@ -333,12 +333,16 @@ if (roleEl) {
 if (window.matchMedia('(hover: hover)').matches) {
     const tiltTargets = document.querySelectorAll('.honor-card, .flagship-card, .project-card, .skill-group, .stat-pill, .profile-frame');
     tiltTargets.forEach(card => {
+        const isProfile = card.classList.contains('profile-frame');
         card.classList.add('tilt-card');
-        const glare = document.createElement('div');
-        glare.className = 'card-glare';
-        card.appendChild(glare);
+        let glare = null;
+        if (!isProfile) {
+            glare = document.createElement('div');
+            glare.className = 'card-glare';
+            card.appendChild(glare);
+        }
 
-        const maxTilt = card.classList.contains('profile-frame') ? 10 : 7;
+        const maxTilt = isProfile ? 10 : 7;
 
         card.addEventListener('mouseenter', () => {
             AudioFX.play('hover');
@@ -352,7 +356,9 @@ if (window.matchMedia('(hover: hover)').matches) {
             const ry = (x - 0.5) * maxTilt;
 
             card.style.transform = `rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-3px)`;
-            glare.style.background = `radial-gradient(circle at ${(x * 100).toFixed(1)}% ${(y * 100).toFixed(1)}%, rgba(255,255,255,0.14), transparent 62%)`;
+            if (glare) {
+                glare.style.background = `radial-gradient(circle at ${(x * 100).toFixed(1)}% ${(y * 100).toFixed(1)}%, rgba(255,255,255,0.14), transparent 62%)`;
+            }
         });
 
         card.addEventListener('mouseleave', () => {
