@@ -3,71 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rao Abdullah Nasir — Computer Engineer</title>
-    <meta name="description" content="Portfolio of Rao Abdullah Nasir, Computer Engineering Student at MUET Jamshoro">
+    <title>Rao Abdullah Nasir — AI, Machine Learning &amp; Software Engineer</title>
+    <meta name="description" content="Portfolio of Rao Abdullah Nasir — B.E. Computer Systems Engineering (Dec 2026), Alibaba Cloud AI Hackathon National Finalist, 2nd Position in Batch &amp; Dept FYP (STAFDRS), 5 Internships.">
+    <meta name="keywords" content="Rao Abdullah Nasir, AI Engineer, Machine Learning Engineer, Python, FastAPI, LangGraph, PyTorch, TypeScript, MUET, Portfolio">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Page Loader -->
     <div class="page-loader" id="pageLoader">
-        <div class="loader-content">
-            <h2 class="loader-text">
-                <span class="loader-char">R</span>
-                <span class="loader-char">a</span>
-                <span class="loader-char">o</span>
-                <span class="loader-char" style="margin-right: 8px;">.</span>
-                <span class="loader-char">A</span>
-                <span class="loader-char">b</span>
-                <span class="loader-char">d</span>
-                <span class="loader-char">u</span>
-                <span class="loader-char">l</span>
-                <span class="loader-char">l</span>
-                <span class="loader-char">a</span>
-                <span class="loader-char">h</span>
-            </h2>
-        </div>
+        <h2 class="loader-text">Rao<span>.</span>Abdullah</h2>
     </div>
 
     <div class="noise"></div>
 
     <nav class="navbar" id="navbar">
         <div class="nav-inner">
-            <a href="#hero" class="nav-logo">Portfolio<span class="dot">.</span></a>
+            <a href="#hero" class="nav-logo">Rao<span class="dot">.</span></a>
             <ul class="nav-links">
-                <li><a href="#education">Education</a></li>
+                <li><a href="#honors">Honors</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Flagship Work</a></li>
                 <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="projects.html">All Projects</a></li>
-                <li><a href="#certifications">Certs</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li><a href="projects.html" class="nav-pill">All 20+ Projects ↗</a></li>
             </ul>
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark or light theme" title="Switch Theme">
                 <span class="toggle-track">
                     <span class="toggle-icon sun">☀</span>
                     <span class="toggle-icon moon">◑</span>
                     <span class="toggle-thumb"></span>
                 </span>
             </button>
-            <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+            <button class="nav-hamburger" id="hamburger" aria-label="Open navigation menu">
                 <span></span><span></span><span></span>
             </button>
         </div>
         <div class="nav-mobile" id="navMobile">
             <ul>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="projects.html">All Projects</a></li>
-                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#honors">National Honors</a></li>
+                <li><a href="#experience">Experience (5 Internships)</a></li>
+                <li><a href="#projects">Flagship Projects</a></li>
+                <li><a href="#skills">Technical Skills</a></li>
+                <li><a href="#education">Education &amp; GPA</a></li>
+                <li><a href="#certifications">Certifications (17)</a></li>
+                <li><a href="projects.html">All 20+ Projects ↗</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
+    <!-- ── HERO ────────────────────────────────────────────── -->
     <section id="hero" class="hero">
         <div class="hero-bg">
             <div class="blob blob-1"></div>
@@ -77,337 +67,701 @@
         </div>
         <div class="hero-inner">
             <div class="hero-text">
-                <p class="hero-eyebrow reveal-up" style="--delay:0.1s">
+                <p class="hero-eyebrow reveal-up" style="--delay:0.05s">
                     <span class="status-dot"></span>
-                    Available for opportunities
+                    Dec 2026 Graduate · Open to On-Site (Karachi / Islamabad) &amp; Remote
                 </p>
-                <h1 class="hero-name reveal-up" style="--delay:0.2s">
-                    <span class="typewriter">Rao<br>Abdullah<br><span class="outline-text">Nasir</span></span>
+                <h1 class="hero-name reveal-up" style="--delay:0.12s">
+                    Rao<br>Abdullah<br><span class="outline-text">Nasir</span>
                 </h1>
-                <p class="hero-role reveal-up" style="--delay:0.35s">
-                    Computer Engineering Student<br>
-                    <span class="hero-uni">Mehran University of Engineering & Technology</span>
+                <div class="hero-headline-rotator reveal-up" style="--delay:0.18s">
+                    <span id="roleRotator">AI &amp; Machine Learning Engineer</span><span class="cursor-blink"></span>
+                </div>
+                <p class="hero-role reveal-up" style="--delay:0.24s">
+                    Building deterministic multi-agent AI pipelines, multi-sensor computer vision models, and fault-tolerant distributed backends.
+                    <span class="hero-uni">B.E. Computer Systems Engineering · MUET Jamshoro (CGPA 3.21 / 4.00 · Sem 6: 3.47 · Sem 7: 3.44)</span>
                 </p>
-                <div class="hero-cta reveal-up" style="--delay:0.5s">
-                    <a href="#projects" class="btn-primary">View My Work</a>
-                    <a href="mailto:abdullahnasirrao7@gmail.com" class="btn-ghost">Get In Touch</a>
+                <div class="hero-cta reveal-up" style="--delay:0.3s">
+                    <a href="#projects" class="btn-primary">Explore Flagship Work</a>
+                    <a href="#contact" class="btn-ghost">Get In Touch</a>
+                    <a href="https://github.com/RaoAbullah" target="_blank" rel="noopener noreferrer" class="btn-ghost">GitHub ↗</a>
                 </div>
             </div>
-            <div class="hero-visual reveal-right" style="--delay:0.3s">
+
+            <div class="hero-visual reveal-right" style="--delay:0.2s">
                 <div class="profile-frame">
                     <div class="profile-ring ring-1"></div>
                     <div class="profile-ring ring-2"></div>
-                    <img src="profile-pic (21).jpeg" alt="Rao Abdullah Nasir" class="profile-img">
+                    <img src="assets/profile.jpg" alt="Rao Abdullah Nasir portrait at MUET" class="profile-img">
                     <div class="profile-badge">
-                        <span>🎓</span> Dec 2026
+                        <span>2nd</span> Batch &amp; Dept FYP
                     </div>
                 </div>
                 <div class="hero-stats">
                     <div class="stat-pill">
-                        <span class="stat-num">15+</span>
-                        <span class="stat-label">Projects</span>
+                        <span class="stat-num" data-target="5" data-suffix="">5</span>
+                        <span class="stat-label">Internships</span>
                     </div>
                     <div class="stat-pill">
-                        <span class="stat-num">13+</span>
+                        <span class="stat-num" data-target="17" data-suffix="">17</span>
                         <span class="stat-label">Certifications</span>
                     </div>
                     <div class="stat-pill">
-                        <span class="stat-num">4+</span>
-                        <span class="stat-label">Languages</span>
+                        <span class="stat-num" data-target="300" data-prefix="Top ">Top 300</span>
+                        <span class="stat-label">Of 16,000+ Teams</span>
+                    </div>
+                    <div class="stat-pill">
+                        <span class="stat-num" data-target="654" data-suffix="">654</span>
+                        <span class="stat-label">Automated Tests</span>
                     </div>
                 </div>
             </div>
         </div>
-        <div class="scroll-hint">
-            <span>Scroll</span>
-            <div class="scroll-line"></div>
+
+        <div class="tech-strip" aria-label="Core Technologies">
+            <div class="tech-track">
+                <span>Python</span><span>PyTorch</span><span>LangGraph</span><span>FastAPI</span><span>Next.js 16</span>
+                <span>TypeScript</span><span>Node.js</span><span>Google Earth Engine</span><span>Gemini Multimodal RAG</span>
+                <span>Three.js &amp; WebGL</span><span>PostgreSQL &amp; PostGIS</span><span>MongoDB Atlas</span>
+                <span>Supabase</span><span>Cursor</span><span>Claude Code</span><span>Gemini CLI</span><span>OpenAI Codex</span>
+                <span>Python</span><span>PyTorch</span><span>LangGraph</span><span>FastAPI</span><span>Next.js 16</span>
+                <span>TypeScript</span><span>Node.js</span><span>Google Earth Engine</span><span>Gemini Multimodal RAG</span>
+                <span>Three.js &amp; WebGL</span><span>PostgreSQL &amp; PostGIS</span><span>MongoDB Atlas</span>
+                <span>Supabase</span><span>Cursor</span><span>Claude Code</span><span>Gemini CLI</span><span>OpenAI Codex</span>
+            </div>
         </div>
     </section>
 
-    <section id="education" class="section">
+    <!-- ── 01 NATIONAL HONORS & ACADEMIC DISTINCTIONS ────── -->
+    <section id="honors" class="section">
         <div class="section-inner">
             <div class="section-header reveal-up">
-                <span class="section-tag">01 — Background</span>
-                <h2 class="section-title">Education</h2>
-            </div>
-            <div class="edu-card reveal-up" style="--delay:0.15s">
-                <div class="edu-year">2022 — 2026</div>
-                <div class="edu-content">
-                    <h3>B.E. Computer Engineering</h3>
-                    <p class="edu-uni">Mehran University of Engineering & Technology, Jamshoro</p>
-                    <p class="edu-note">Expected Graduation: December 2026</p>
-                    <div class="edu-tags">
-                        <span>Computer Networks</span>
-                        <span>Machine Learning</span>
-                        <span>Embedded Systems</span>
-                        <span>Data Structures</span>
-                    </div>
+                <div>
+                    <span class="section-tag">01 — Recognitions &amp; Awards</span>
+                    <h2 class="section-title">National Honors &amp; Distinctions</h2>
                 </div>
-                <div class="edu-icon">🎓</div>
+                <p class="section-subtitle">Competitive hackathons, departmental academic rankings, and peer-reviewed research presentations.</p>
+            </div>
+
+            <div class="honors-grid">
+                <article class="honor-card honor-highlight reveal-up" style="--delay:0.05s">
+                    <div class="honor-top">
+                        <span class="honor-pill">National Finalist · Top ~1.8%</span>
+                        <span class="honor-date">Oct 2026</span>
+                    </div>
+                    <h3>Alibaba Cloud AI Hackathon Pakistan 2026</h3>
+                    <p class="honor-issuer">Alibaba Cloud × Cognix × Alkhidmat Foundation × Bano Qabil</p>
+                    <p class="honor-desc">Qualified among the <strong>Top 300 nationwide out of 16,000+ submissions</strong> with <strong>Tadbeer AI 2.0</strong> (Financial Inclusion, #P00824). Pitched face-to-face at NASTP Karachi regional round and Pak-China Friendship Centre, Islamabad national finals.</p>
+                    <div class="honor-meta">Verification ID: KHI-03OCT26-P00824-4</div>
+                </article>
+
+                <article class="honor-card honor-highlight reveal-up" style="--delay:0.1s">
+                    <div class="honor-top">
+                        <span class="honor-pill">2nd Position · Batch &amp; Dept</span>
+                        <span class="honor-date">Dec 2026</span>
+                    </div>
+                    <h3>2nd Position in Entire Batch &amp; Department (FYP)</h3>
+                    <p class="honor-issuer">Dept. of Computer Systems Engineering, MUET Jamshoro</p>
+                    <p class="honor-desc">Awarded <strong>2nd Position overall across Batch 22CS &amp; the Department</strong> for <strong>STAFDRS</strong> — an ISO 9001 UKAS compliant spatio-temporal AI framework fusing 38 satellite feeds and dual UNet/ConvGRU deep learning models across Sindh.</p>
+                    <div class="honor-meta">50/50 Co-Lead · Dr. Bushra Naz (Supervisor)</div>
+                </article>
+
+                <article class="honor-card reveal-up" style="--delay:0.15s">
+                    <div class="honor-top">
+                        <span class="honor-pill">11th Nationwide</span>
+                        <span class="honor-date">2026</span>
+                    </div>
+                    <h3>AI Seekho 2026 Google Antigravity Hackathon</h3>
+                    <p class="honor-issuer">Google for Developers × MoITT × Telenor 4G × Innovista</p>
+                    <p class="honor-desc">Ranked <strong>11th Position overall nationwide</strong> and earned the <strong>Regional Shortlist</strong> certificate among hundreds of competitive engineering teams for rapid AI delivery under pressure.</p>
+                    <div class="honor-meta">National &amp; Regional Distinction</div>
+                </article>
+
+                <article class="honor-card reveal-up" style="--delay:0.2s">
+                    <div class="honor-top">
+                        <span class="honor-pill">Scholarly Research</span>
+                        <span class="honor-date">Oct 2026</span>
+                    </div>
+                    <h3>GuardPulse: Fail-Safe GLOF Early Warning (UN SDG 13)</h3>
+                    <p class="honor-issuer">DecentraSec × ScholarMark × AIC ACM Student Chapter</p>
+                    <p class="honor-desc">Presented technical architecture at the 1st Student Posters &amp; Extended Abstract Symposium (Jamshoro) for dual-verified, triple-redundant flood alerts protecting 7.1M people in Gilgit-Baltistan.</p>
+                    <div class="honor-meta">Endorsed by DecentraSec &amp; AIC ACM Chapter</div>
+                </article>
             </div>
         </div>
     </section>
 
-    <section id="skills" class="section section-alt">
+    <!-- ── 02 EXPERIENCE (5 INTERNSHIPS) ─────────────────── -->
+    <section id="experience" class="section section-alt">
         <div class="section-inner">
             <div class="section-header reveal-up">
-                <span class="section-tag">02 — Capabilities</span>
-                <h2 class="section-title">Skills</h2>
+                <div>
+                    <span class="section-tag">02 — Industry Exposure</span>
+                    <h2 class="section-title">Experience (5 Internships)</h2>
+                </div>
+                <p class="section-subtitle">Hands-on engineering across AI SaaS MVPs, LLM pipelines, Python ETL automation, full-stack REST APIs, and digital hardware design.</p>
             </div>
-            <div class="skills-grid">
-                <div class="skill-group reveal-up" style="--delay:0.1s">
-                    <div class="skill-group-icon">⌨️</div>
-                    <h3>Programming Languages</h3>
-                    <div class="skill-chips">
-                        <span class="chip">Python</span>
-                        <span class="chip">Java</span>
-                        <span class="chip">C++</span>
-                        <span class="chip">MATLAB</span>
+
+            <div class="exp-timeline">
+                <div class="exp-item reveal-up" style="--delay:0.05s">
+                    <div class="exp-header">
+                        <div>
+                            <h3 class="exp-role">Web Developer Intern</h3>
+                            <p class="exp-company">SoloGenAI Pvt. Ltd. · Remote</p>
+                        </div>
+                        <span class="exp-dates">Jul 2026 – Sep 2026 · 3 Months</span>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Engineered responsive full-stack web application modules and user interfaces for client-facing products.</li>
+                        <li>Built REST API endpoints integrating internal generative AI backend services while participating in online employer requirement meetings.</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span>Full-Stack Web</span><span>REST APIs</span><span>GenAI Integration</span>
                     </div>
                 </div>
-                <div class="skill-group reveal-up" style="--delay:0.2s">
-                    <div class="skill-group-icon">🌐</div>
-                    <h3>Web Development</h3>
-                    <div class="skill-chips">
-                        <span class="chip">HTML</span>
-                        <span class="chip">CSS</span>
-                        <span class="chip">JavaScript</span>
+
+                <div class="exp-item reveal-up" style="--delay:0.1s">
+                    <div class="exp-header">
+                        <div>
+                            <h3 class="exp-role">AI Engineer Intern</h3>
+                            <p class="exp-company">Decode Lab.tech · Remote</p>
+                        </div>
+                        <span class="exp-dates">Jun 2026 – Jul 2026 · 1 Month</span>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Built generative AI workflows, model fine-tuning scripts, and backend agentic integrations in Python.</li>
+                        <li>Collaborated via online employer reviews while accelerating daily delivery using Cursor, Claude Code, Gemini CLI, and OpenAI Codex.</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span>Python</span><span>Agentic Workflows</span><span>Fine-Tuning</span><span>AI Dev Tools</span>
                     </div>
                 </div>
-                <div class="skill-group reveal-up" style="--delay:0.3s">
-                    <div class="skill-group-icon">🗄️</div>
-                    <h3>Databases & Tools</h3>
-                    <div class="skill-chips">
-                        <span class="chip">MySQL</span>
-                        <span class="chip">PostgreSQL</span>
-                        <span class="chip">Git</span>
-                        <span class="chip">Docker</span>
-                        <span class="chip">Kubernetes</span>
+
+                <div class="exp-item reveal-up" style="--delay:0.15s">
+                    <div class="exp-header">
+                        <div>
+                            <h3 class="exp-role">Data Analysis Intern</h3>
+                            <p class="exp-company">Qwetrum Technologies · Remote</p>
+                        </div>
+                        <span class="exp-dates">Jun 2026 · 1 Month</span>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Automated tabular data-cleaning ETL pipelines and missing-record validation using Python, Pandas, and NumPy.</li>
+                        <li>Executed Exploratory Data Analysis (EDA) and delivered business intelligence diagnostic visuals with Matplotlib and Seaborn.</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span>Python</span><span>Pandas</span><span>NumPy</span><span>EDA &amp; ETL</span>
                     </div>
                 </div>
-                <div class="skill-group reveal-up" style="--delay:0.4s">
-                    <div class="skill-group-icon">🧠</div>
-                    <h3>Core Competencies</h3>
-                    <div class="skill-chips">
-                        <span class="chip">Problem Solving</span>
-                        <span class="chip">Team Leadership</span>
-                        <span class="chip">Communication</span>
+
+                <div class="exp-item reveal-up" style="--delay:0.2s">
+                    <div class="exp-header">
+                        <div>
+                            <h3 class="exp-role">AI SaaS Product Developer Intern</h3>
+                            <p class="exp-company">Technologia Solutions LLC · Remote (USA)</p>
+                        </div>
+                        <span class="exp-dates">Dec 2025 – Feb 2026 · 2 Months</span>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Built the <strong>PrepMaster / Interviewpractice</strong> AI mock-interview SaaS MVP end-to-end with role-based questions and structured prep timers.</li>
+                        <li>Implemented browser-local video/audio capture via HTML5 <code>MediaRecorder</code> and integrated Supabase Auth, keeping media private and avoiding cloud storage bills.</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span>JavaScript ES6+</span><span>WebRTC MediaRecorder</span><span>Supabase Auth</span><span>SaaS MVP</span>
+                    </div>
+                </div>
+
+                <div class="exp-item reveal-up" style="--delay:0.25s">
+                    <div class="exp-header">
+                        <div>
+                            <h3 class="exp-role">Digital Logic Designer Intern</h3>
+                            <p class="exp-company">Dept. of Electronic Engineering, MUET · On-Site</p>
+                        </div>
+                        <span class="exp-dates">Jan 2024 · 1 Month</span>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Designed, simulated, and debugged combinational and sequential digital hardware circuits, counters, and decoders on breadboards and simulation tools.</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span>Digital Logic</span><span>Hardware Prototyping</span><span>Circuit Verification</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- ── 03 FEATURED FLAGSHIP PROJECTS ─────────────────── -->
     <section id="projects" class="section">
         <div class="section-inner">
             <div class="section-header reveal-up">
-                <span class="section-tag">03 — Work</span>
-                <h2 class="section-title">Projects</h2>
+                <div>
+                    <span class="section-tag">03 — Flagship Systems</span>
+                    <h2 class="section-title">Featured Engineering Projects</h2>
+                </div>
+                <p class="section-subtitle">Production-grade deep learning, multi-agent AI, distributed consensus, and live SaaS platforms.</p>
             </div>
-            <div class="projects-list">
 
-                <a href="https://raoabullah.github.io/Interviewpractice/" target="_blank" class="project-row project-featured reveal-up" style="--delay:0.1s">
-                    <div class="project-num">01</div>
-                    <div class="project-info">
-                        <div class="project-featured-badge">⭐ Internship Project</div>
-                        <h3>Interview Practice Web App</h3>
-                        <p>Built during AI SaaS internship at Technologia Solutions LLC — simulate real interviews with role-based questions, 30-sec thinking timer, audio/video recording & downloadable sessions. Privacy-first, runs locally.</p>
-                        <div class="project-tech">
-                            <span>Web App</span><span>JavaScript</span><span>Media APIs</span><span>MVP</span><span>AI SaaS</span>
-                        </div>
+            <div class="flagship-grid">
+                <!-- STAFDRS -->
+                <article class="flagship-card reveal-up" style="--delay:0.05s">
+                    <div class="flagship-head">
+                        <span class="flagship-badge">2nd in Batch &amp; Dept · FYP</span>
+                        <span class="flagship-icon">🛰️</span>
                     </div>
-                    <div class="project-icon-large">🎙️</div>
-                    <div class="project-arrow">→</div>
-                </a>
-
-                <a href="https://github.com/RaoAbullah/Recovery-System-With-Flask-API-GUI" target="_blank" class="project-row reveal-up" style="--delay:0.2s">
-                    <div class="project-num">02</div>
-                    <div class="project-info">
-                        <h3>Recipe Finder</h3>
-                        <p>Web application to discover recipes using live API data with intuitive search functionality.</p>
-                        <div class="project-tech">
-                            <span>Web App</span><span>Python</span><span>Flask</span><span>API</span>
-                        </div>
+                    <h3>STAFDRS: Spatio-Temporal AI Framework for Sindh Desertification Risk</h3>
+                    <p>50/50 co-led end-to-end geospatial AI platform fusing 38 satellite/climate channels across Sindh (140,914 km²). Trained a 13.3M-param CNN-UNet for current MEDALUS risk and a ConvGRU-UNet forecaster to 2030, paired with a MongoDB + Supabase PostGIS backend and Google Gemini Multimodal RAG copilot.</p>
+                    <div class="metric-row">
+                        <span class="metric-chip">R2 = 0.8543</span>
+                        <span class="metric-chip">Pearson r = 0.9581</span>
+                        <span class="metric-chip">91.9% Recall</span>
+                        <span class="metric-chip">53M+ Pixels</span>
                     </div>
-                    <div class="project-icon-large">🍳</div>
-                    <div class="project-arrow">→</div>
-                </a>
-
-                <a href="https://github.com/ahmedfarazsyk/restroperator" target="_blank" class="project-row reveal-up" style="--delay:0.3s">
-                    <div class="project-num">03</div>
-                    <div class="project-info">
-                        <h3>Restaurant Management System</h3>
-                        <p>Desktop application to manage operations, inventory, and customer orders efficiently.</p>
-                        <div class="project-tech">
-                            <span>Desktop App</span><span>Management</span><span>Database</span>
-                        </div>
+                    <div class="project-tech">
+                        <span>Python</span><span>PyTorch</span><span>FastAPI</span><span>Next.js 16</span><span>GEE</span><span>Gemini RAG</span><span>MongoDB</span><span>Supabase</span>
                     </div>
-                    <div class="project-icon-large">🍽️</div>
-                    <div class="project-arrow">→</div>
-                </a>
-
-                <a href="https://www.linkedin.com/posts/rao-abdullah-rajput_a-heart-disease-prediction-ai-model-with-activity-7404007405883297792-KQe2" target="_blank" class="project-row reveal-up" style="--delay:0.4s">
-                    <div class="project-num">04</div>
-                    <div class="project-info">
-                        <h3>Heart Disease Prediction Model</h3>
-                        <p>Machine learning model to predict heart disease using clinical patient data.</p>
-                        <div class="project-tech">
-                            <span>ML</span><span>Python</span><span>Healthcare</span>
-                        </div>
+                    <div class="flagship-actions">
+                        <a href="https://github.com/RaoAbullah/sindh-desertification-risk-prediction-and-forecasting" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repository ↗</a>
                     </div>
-                    <div class="project-icon-large">🤖</div>
-                    <div class="project-arrow">→</div>
-                </a>
+                </article>
 
-                <a href="https://github.com/ahmedfarazsyk/rockpaperscissor" target="_blank" class="project-row reveal-up" style="--delay:0.5s">
-                    <div class="project-num">05</div>
-                    <div class="project-info">
-                        <h3>Rock Paper Scissor Game</h3>
-                        <p>Interactive GUI-based game with intelligent opponent AI and score tracking system.</p>
-                        <div class="project-tech">
-                            <span>Game</span><span>GUI</span><span>AI</span>
-                        </div>
+                <!-- Tadbeer AI 2.0 -->
+                <article class="flagship-card reveal-up" style="--delay:0.1s">
+                    <div class="flagship-head">
+                        <span class="flagship-badge">Top 300 / 16,000+ · Alibaba Cloud</span>
+                        <span class="flagship-icon">🤖</span>
                     </div>
-                    <div class="project-icon-large">🎮</div>
-                    <div class="project-arrow">→</div>
-                </a>
-
-                <a href="https://github.com/RaoAbullah/studentdashboard" target="_blank" class="project-row reveal-up" style="--delay:0.6s">
-                    <div class="project-num">06</div>
-                    <div class="project-info">
-                        <h3>Student Dashboard</h3>
-                        <p>Interactive dashboard to track academic progress, manage courses, and monitor performance metrics.</p>
-                        <div class="project-tech">
-                            <span>Dashboard</span><span>Analytics</span><span>Web</span>
-                        </div>
+                    <h3>Tadbeer AI 2.0: Deterministic Multi-Agent FinTech Platform</h3>
+                    <p>Trilingual financial inclusion platform (English, Urdu, Roman Urdu). Built a LangGraph supervisor router with Gemini-primary / Groq-fallback availability and separated all financial arithmetic into deterministic Python <code>Decimal</code> code backed by live World Bank, PBS SPI, and SBP KIBOR data.</p>
+                    <div class="metric-row">
+                        <span class="metric-chip">654 Automated Tests (100%)</span>
+                        <span class="metric-chip">3 Languages</span>
+                        <span class="metric-chip">Top ~1.8% Nationwide</span>
                     </div>
-                    <div class="project-icon-large">📊</div>
-                    <div class="project-arrow">→</div>
-                </a>
+                    <div class="project-tech">
+                        <span>LangGraph</span><span>Python (Decimal)</span><span>Gemini API</span><span>Groq</span><span>Flutter</span><span>Firebase</span><span>Riverpod</span>
+                    </div>
+                    <div class="flagship-actions">
+                        <a href="https://github.com/RaoAbullah/tadbeer-ai" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repository ↗</a>
+                    </div>
+                </article>
 
+                <!-- RaftFS -->
+                <article class="flagship-card reveal-up" style="--delay:0.15s">
+                    <div class="flagship-head">
+                        <span class="flagship-badge">Distributed Systems &amp; 3D WebGL</span>
+                        <span class="flagship-icon">⚡</span>
+                    </div>
+                    <h3>RaftFS: Fault-Tolerant Consensus Engine &amp; 3D Cluster Visualizer</h3>
+                    <p>Distributed document storage engine implementing Raft leader election, randomized election timeouts, N/2 + 1 majority quorum replication, SHA-256 block verification, parallel MapReduce queries, and an interactive Three.js WebGL cluster visualizer with Chaos Monkey fault injection.</p>
+                    <div class="metric-row">
+                        <span class="metric-chip">&lt;2.5s Failover</span>
+                        <span class="metric-chip">Sub-70ms Search</span>
+                        <span class="metric-chip">SHA-256 Quorum</span>
+                    </div>
+                    <div class="project-tech">
+                        <span>Node.js</span><span>TypeScript</span><span>Three.js</span><span>WebGL</span><span>MapReduce</span><span>Raft Consensus</span>
+                    </div>
+                    <div class="flagship-actions">
+                        <a href="https://github.com/RaoAbullah/raftfs" target="_blank" rel="noopener noreferrer" class="project-link">GitHub Repository ↗</a>
+                    </div>
+                </article>
+
+                <!-- PrepMaster -->
+                <article class="flagship-card reveal-up" style="--delay:0.2s">
+                    <div class="flagship-head">
+                        <span class="flagship-badge">Live AI SaaS Product</span>
+                        <span class="flagship-icon">🎙️</span>
+                    </div>
+                    <h3>PrepMaster (Interviewpractice): AI Interview Simulator SaaS</h3>
+                    <p>Production mock-interview simulator generating role-specific question sets from custom job descriptions with a 3-second countdown, 30-second prep timer, browser-local WebRTC video/audio capture, local WebM/MP4 exports, and Supabase session authentication.</p>
+                    <div class="metric-row">
+                        <span class="metric-chip">Live Deployment</span>
+                        <span class="metric-chip">Client-Side Privacy</span>
+                    </div>
+                    <div class="project-tech">
+                        <span>JavaScript ES6+</span><span>WebRTC MediaRecorder</span><span>Supabase Auth</span><span>HTML5 / CSS3</span>
+                    </div>
+                    <div class="flagship-actions">
+                        <a href="https://raoabullah.github.io/Interviewpractice/" target="_blank" rel="noopener noreferrer" class="project-link">Live Demo ↗</a>
+                        <a href="https://v0-interview-practice-tool-beryl.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">Vercel Deployment ↗</a>
+                    </div>
+                </article>
             </div>
-            <div class="projects-footer reveal-up" style="--delay:0.7s">
-                <a href="projects.html" class="btn-primary">Browse full project library</a>
+
+            <div class="projects-footer reveal-up" style="--delay:0.25s">
+                <a href="projects.html" class="btn-primary btn-large">Browse All 20+ Software, ML &amp; Hardware Projects ↗</a>
             </div>
         </div>
     </section>
 
-    <section id="certifications" class="section section-alt">
+    <!-- ── 04 SKILLS MATRIX ───────────────────────────────── -->
+    <section id="skills" class="section section-alt">
         <div class="section-inner">
             <div class="section-header reveal-up">
-                <span class="section-tag">04 — Achievements</span>
-                <h2 class="section-title">Certifications</h2>
+                <div>
+                    <span class="section-tag">04 — Technical Stack</span>
+                    <h2 class="section-title">Skills &amp; Capabilities</h2>
+                </div>
+                <p class="section-subtitle">Full-stack AI engineering toolkit from neural training pipelines to web interfaces and distributed consensus.</p>
             </div>
-            <div class="certs-grid">
 
-                <!-- FEATURED INTERNSHIP CERT -->
-                <div class="cert-card cert-featured reveal-up" style="--delay:0.05s">
-                    <div class="cert-icon">🏢</div>
-                    <div class="cert-info">
-                        <div class="cert-badge-label">Internship Certificate</div>
-                        <h3>AI SaaS Product Intern</h3>
-                        <p>Technologia Solutions LLC</p>
-                        <p class="cert-duration">2-Month Internship · Built Interview Practice Web App</p>
-                        <span class="cert-date">2025</span>
+            <div class="skills-grid">
+                <div class="skill-group reveal-up" style="--delay:0.05s">
+                    <div class="skill-group-head">
+                        <span class="skill-group-icon">⌨️</span>
+                        <h3>Languages &amp; Web Engineering</h3>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="chip">Python</span>
+                        <span class="chip">TypeScript</span>
+                        <span class="chip">JavaScript (ES6+)</span>
+                        <span class="chip">Dart / Flutter</span>
+                        <span class="chip">C++</span>
+                        <span class="chip">Java</span>
+                        <span class="chip">SQL</span>
+                        <span class="chip">MATLAB</span>
+                        <span class="chip">FastAPI</span>
+                        <span class="chip">Flask</span>
+                        <span class="chip">Next.js 16</span>
+                        <span class="chip">React</span>
+                        <span class="chip">Node.js</span>
+                        <span class="chip">REST APIs</span>
+                        <span class="chip">Three.js &amp; WebGL</span>
                     </div>
                 </div>
 
-                <div class="cert-card reveal-up" style="--delay:0.1s">
+                <div class="skill-group reveal-up" style="--delay:0.1s">
+                    <div class="skill-group-head">
+                        <span class="skill-group-icon">🧠</span>
+                        <h3>AI, Agents &amp; Computer Vision</h3>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="chip">LangGraph</span>
+                        <span class="chip">Gemini API &amp; Multimodal RAG</span>
+                        <span class="chip">Groq</span>
+                        <span class="chip">PyTorch</span>
+                        <span class="chip">TensorFlow</span>
+                        <span class="chip">Scikit-learn</span>
+                        <span class="chip">XGBoost</span>
+                        <span class="chip">CNN-UNet</span>
+                        <span class="chip">ConvGRU Seq2Seq</span>
+                        <span class="chip">Transformers</span>
+                        <span class="chip">Deterministic Python Decimal</span>
+                    </div>
+                </div>
+
+                <div class="skill-group reveal-up" style="--delay:0.15s">
+                    <div class="skill-group-head">
+                        <span class="skill-group-icon">🛰️</span>
+                        <h3>Data, Geospatial &amp; Databases</h3>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="chip">Google Earth Engine (GEE)</span>
+                        <span class="chip">Sentinel-1 SAR &amp; Sentinel-2</span>
+                        <span class="chip">Pandas &amp; NumPy</span>
+                        <span class="chip">Rasterio</span>
+                        <span class="chip">PostgreSQL &amp; PostGIS</span>
+                        <span class="chip">MongoDB Atlas</span>
+                        <span class="chip">Supabase</span>
+                        <span class="chip">Firebase &amp; Firestore</span>
+                        <span class="chip">MySQL &amp; SQLite</span>
+                        <span class="chip">MapReduce &amp; Raft Consensus</span>
+                    </div>
+                </div>
+
+                <div class="skill-group reveal-up" style="--delay:0.2s">
+                    <div class="skill-group-head">
+                        <span class="skill-group-icon">🛠️</span>
+                        <h3>AI Dev Tools, Testing &amp; DevOps</h3>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="chip">Cursor</span>
+                        <span class="chip">Claude Code</span>
+                        <span class="chip">Gemini CLI</span>
+                        <span class="chip">OpenAI Codex</span>
+                        <span class="chip">Automated Testing (654+ Suites)</span>
+                        <span class="chip">Git &amp; GitHub Actions</span>
+                        <span class="chip">Docker</span>
+                        <span class="chip">Linux</span>
+                        <span class="chip">Postman</span>
+                        <span class="chip">WebRTC MediaRecorder</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── 05 EDUCATION & GPA TRAJECTORY ──────────────────── -->
+    <section id="education" class="section">
+        <div class="section-inner">
+            <div class="section-header reveal-up">
+                <div>
+                    <span class="section-tag">05 — Academic Foundation</span>
+                    <h2 class="section-title">Education &amp; Academic Trajectory</h2>
+                </div>
+                <p class="section-subtitle">Consistent upward academic performance across 117 credit hours with zero failures.</p>
+            </div>
+
+            <div class="edu-stack">
+                <div class="edu-card reveal-up" style="--delay:0.1s">
+                    <div class="edu-top">
+                        <div>
+                            <h3>Bachelor of Engineering (B.E.), Computer Systems Engineering</h3>
+                            <p class="edu-uni">Mehran University of Engineering &amp; Technology (MUET), Jamshoro</p>
+                            <p class="edu-note">Batch 22CS · Roll No: 22CS067 · Expected Graduation: December 2026</p>
+                        </div>
+                        <span class="edu-year">Dec 2022 – Dec 2026</span>
+                    </div>
+
+                    <div class="edu-stats-row">
+                        <div class="edu-kpi">
+                            <strong>3.21 / 4.00</strong>
+                            <span>Cumulative GPA</span>
+                        </div>
+                        <div class="edu-kpi">
+                            <strong>117 Credits</strong>
+                            <span>376.0 Quality Points</span>
+                        </div>
+                        <div class="edu-kpi">
+                            <strong>0 Failures</strong>
+                            <span>Across 7 Semesters</span>
+                        </div>
+                        <div class="edu-kpi">
+                            <strong>3.47 &amp; 3.44</strong>
+                            <span>Sem 6 &amp; Sem 7 GPAs</span>
+                        </div>
+                    </div>
+
+                    <div class="gpa-chart" aria-label="Semester-by-semester GPA progression">
+                        <div class="gpa-bar-wrap">
+                            <span class="gpa-val">2.71</span>
+                            <div class="gpa-bar-bg"><div class="gpa-bar-fill" style="height:68%;"></div></div>
+                            <span class="gpa-sem">Sem 1</span>
+                        </div>
+                        <div class="gpa-bar-wrap">
+                            <span class="gpa-val">3.30</span>
+                            <div class="gpa-bar-bg"><div class="gpa-bar-fill" style="height:82%;"></div></div>
+                            <span class="gpa-sem">Sem 2</span>
+                        </div>
+                        <div class="gpa-bar-wrap">
+                            <span class="gpa-val">3.33</span>
+                            <div class="gpa-bar-bg"><div class="gpa-bar-fill" style="height:83%;"></div></div>
+                            <span class="gpa-sem">Sem 3</span>
+                        </div>
+                        <div class="gpa-bar-wrap">
+                            <span class="gpa-val">3.17</span>
+                            <div class="gpa-bar-bg"><div class="gpa-bar-fill" style="height:79%;"></div></div>
+                            <span class="gpa-sem">Sem 4</span>
+                        </div>
+                        <div class="gpa-bar-wrap">
+                            <span class="gpa-val">3.14</span>
+                            <div class="gpa-bar-bg"><div class="gpa-bar-fill" style="height:78%;"></div></div>
+                            <span class="gpa-sem">Sem 5</span>
+                        </div>
+                        <div class="gpa-bar-wrap">
+                            <span class="gpa-val">3.47</span>
+                            <div class="gpa-bar-bg"><div class="gpa-bar-fill" style="height:87%;"></div></div>
+                            <span class="gpa-sem">Sem 6</span>
+                        </div>
+                        <div class="gpa-bar-wrap">
+                            <span class="gpa-val">3.44</span>
+                            <div class="gpa-bar-bg"><div class="gpa-bar-fill" style="height:86%;"></div></div>
+                            <span class="gpa-sem">Sem 7</span>
+                        </div>
+                    </div>
+
+                    <div class="edu-tags">
+                        <span>Data Structures &amp; Algorithms</span>
+                        <span>Database Management Systems</span>
+                        <span>Machine Learning &amp; AI</span>
+                        <span>Operating Systems</span>
+                        <span>Computer Networks</span>
+                        <span>Software Engineering</span>
+                        <span>Computer Architecture</span>
+                        <span>Digital Signal Processing</span>
+                    </div>
+                </div>
+
+                <div class="edu-subgrid">
+                    <div class="edu-mini-card reveal-up" style="--delay:0.15s">
+                        <h4>Intermediate (HSC) — Pre-Engineering · Grade A1</h4>
+                        <p>The City School · Nov 2020 – Nov 2022</p>
+                    </div>
+                    <div class="edu-mini-card reveal-up" style="--delay:0.2s">
+                        <h4>Cinematography &amp; Visual Production</h4>
+                        <p>GFX Mentor Specialized Training · Apr 2021 – Dec 2021</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── 06 CERTIFICATIONS VAULT (ALL 17 VERIFIED) ──────── -->
+    <section id="certifications" class="section section-alt">
+        <div class="section-inner">
+            <div class="section-header reveal-up">
+                <div>
+                    <span class="section-tag">06 — Verified Credentials</span>
+                    <h2 class="section-title">17 Certifications &amp; Honors</h2>
+                </div>
+                <div class="filter-bar" id="certFilterBar" role="tablist" aria-label="Filter certifications">
+                    <button class="filter-btn active" data-filter="all">All (17)</button>
+                    <button class="filter-btn" data-filter="ai">AI &amp; Cloud</button>
+                    <button class="filter-btn" data-filter="honors">Hackathons &amp; Research</button>
+                    <button class="filter-btn" data-filter="internship">Internships</button>
+                    <button class="filter-btn" data-filter="core">Engineering &amp; Leadership</button>
+                </div>
+            </div>
+
+            <div class="certs-grid" id="certsGrid">
+                <div class="cert-card cert-featured" data-cat="ai">
+                    <div class="cert-icon">✨</div>
+                    <div class="cert-info">
+                        <h3>Google AI Essentials Specialization</h3>
+                        <p>Google</p>
+                        <span class="cert-date">2026</span>
+                    </div>
+                </div>
+
+                <div class="cert-card cert-featured" data-cat="honors">
+                    <div class="cert-icon">🏆</div>
+                    <div class="cert-info">
+                        <h3>National Finalist — Alibaba Cloud AI Hackathon (Top 300 / 16k+)</h3>
+                        <p>Alibaba Cloud × Cognix × Bano Qabil (ID: KHI-03OCT26-P00824-4)</p>
+                        <span class="cert-date">Oct 2026</span>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-cat="honors">
+                    <div class="cert-icon">📜</div>
+                    <div class="cert-info">
+                        <h3>GuardPulse Poster &amp; Extended Abstract Presentation</h3>
+                        <p>DecentraSec × ScholarMark × AIC ACM Student Chapter</p>
+                        <span class="cert-date">Oct 2026</span>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-cat="honors">
+                    <div class="cert-icon">🎯</div>
+                    <div class="cert-info">
+                        <h3>Regional Shortlist &amp; 11th Position Nationwide — AI Seekho 2026</h3>
+                        <p>Google for Developers × MoITT × Telenor × Innovista</p>
+                        <span class="cert-date">2026</span>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-cat="internship">
+                    <div class="cert-icon">🏢</div>
+                    <div class="cert-info">
+                        <h3>AI SaaS Product Developer Internship Certificate</h3>
+                        <p>Technologia Solutions LLC (USA)</p>
+                        <span class="cert-date">Feb 2026</span>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-cat="ai">
                     <div class="cert-icon">🤖</div>
                     <div class="cert-info">
-                        <h3>Mastering AI Email Agents</h3>
+                        <h3>Mastering AI Email Agents Masterclass</h3>
                         <p>DataCrumbs</p>
                         <span class="cert-date">Jan 2026</span>
                     </div>
                 </div>
-                <div class="cert-card reveal-up" style="--delay:0.15s">
+
+                <div class="cert-card" data-cat="core">
                     <div class="cert-icon">🚀</div>
                     <div class="cert-info">
-                        <h3>Startup Mindset: Campus Ideas to Reality</h3>
-                        <p>AIC + MUET</p>
+                        <h3>The Startup Mindset: Turning Ideas Into Reality</h3>
+                        <p>AIC-MUET</p>
                         <span class="cert-date">Nov 2025</span>
                     </div>
                 </div>
-                <div class="cert-card reveal-up" style="--delay:0.2s">
-                    <div class="cert-icon">🏆</div>
+
+                <div class="cert-card" data-cat="core">
+                    <div class="cert-icon">🎤</div>
                     <div class="cert-info">
-                        <h3>MUET Talent Hunt V</h3>
-                        <p>MUDDS</p>
+                        <h3>ALL MUET Talent Hunt V</h3>
+                        <p>MUDDS (Debating &amp; Dramatic Society)</p>
                         <span class="cert-date">Sep 2025</span>
                     </div>
                 </div>
-                <div class="cert-card reveal-up" style="--delay:0.25s">
+
+                <div class="cert-card" data-cat="core">
                     <div class="cert-icon">💡</div>
                     <div class="cert-info">
-                        <h3>Developing Emotional Intelligence</h3>
+                        <h3>Developing Your Emotional Intelligence</h3>
                         <p>LinkedIn Learning</p>
                         <span class="cert-date">Sep 2025</span>
                     </div>
                 </div>
-                <div class="cert-card reveal-up" style="--delay:0.3s">
+
+                <div class="cert-card" data-cat="honors">
                     <div class="cert-icon">🎓</div>
                     <div class="cert-info">
-                        <h3>INCCST'25</h3>
-                        <p>MUET</p>
+                        <h3>INCCST'25 International Conference Participation</h3>
+                        <p>MUET Jamshoro</p>
                         <span class="cert-date">Feb 2025</span>
                     </div>
                 </div>
-                <div class="cert-card reveal-up" style="--delay:0.35s">
-                    <a href="https://www.coursera.org/account/accomplishments/records/WCTCEJYXC9U8" target="_blank" class="cert-link-wrap">
-                        <div class="cert-icon">🤖</div>
-                        <div class="cert-info">
-                            <h3>Introduction to Generative AI</h3>
-                            <p>Coursera</p>
-                            <span class="cert-date">Dec 2024 · View ↗</span>
-                        </div>
-                    </a>
-                </div>
-                <div class="cert-card reveal-up" style="--delay:0.4s">
-                    <div class="cert-icon">📜</div>
-                    <div class="cert-info">
-                        <h3>HTML/CSS Bootcamp</h3>
-                        <p>Open Weaver</p>
-                        <span class="cert-date">Nov 2024</span>
-                    </div>
-                </div>
-                <div class="cert-card reveal-up" style="--delay:0.45s">
-                    <a href="https://www.coursera.org/account/accomplishments/records/7CQ3H7T4ZX3M" target="_blank" class="cert-link-wrap">
-                        <div class="cert-icon">🤖</div>
-                        <div class="cert-info">
-                            <h3>AI For Everyone</h3>
-                            <p>Coursera</p>
-                            <span class="cert-date">May 2024 · View ↗</span>
-                        </div>
-                    </a>
-                </div>
-                <div class="cert-card reveal-up" style="--delay:0.5s">
+
+                <div class="cert-card" data-cat="core">
                     <div class="cert-icon">💼</div>
                     <div class="cert-info">
                         <h3>Google Soft Skills Program</h3>
-                        <p>PAFLA</p>
+                        <p>PAFLA × Google</p>
                         <span class="cert-date">Aug 2024</span>
                     </div>
                 </div>
-                <div class="cert-card reveal-up" style="--delay:0.55s">
+
+                <div class="cert-card" data-cat="core">
                     <div class="cert-icon">📊</div>
                     <div class="cert-info">
-                        <h3>MATLAB Onramp</h3>
-                        <p>Coursera</p>
+                        <h3>MATLAB Onramp Certificate</h3>
+                        <p>MathWorks</p>
                         <span class="cert-date">Aug 2024</span>
                     </div>
                 </div>
-                <div class="cert-card reveal-up" style="--delay:0.6s">
+
+                <a href="https://www.coursera.org/account/accomplishments/records/7CQ3H7T4ZX3M" target="_blank" rel="noopener noreferrer" class="cert-card" data-cat="ai">
+                    <div class="cert-icon">🧠</div>
+                    <div class="cert-info">
+                        <h3>AI For Everyone (ID: 7CQ3H7T4ZX3M)</h3>
+                        <p>DeepLearning.AI · Coursera</p>
+                        <span class="cert-date">May 2024 · Verify ↗</span>
+                    </div>
+                </a>
+
+                <div class="cert-card" data-cat="internship">
                     <div class="cert-icon">⚙️</div>
                     <div class="cert-info">
-                        <h3>Digital Logic & Design Internship</h3>
-                        <p>MUET</p>
-                        <span class="cert-date">Jan 2024</span>
+                        <h3>Digital Logic Designer Internship Certificate</h3>
+                        <p>Dept. of Electronic Engineering, MUET</p>
+                        <span class="cert-date">Feb 2024</span>
                     </div>
                 </div>
-                <div class="cert-card reveal-up" style="--delay:0.65s">
-                    <div class="cert-icon">📜</div>
+
+                <a href="https://www.coursera.org/account/accomplishments/records/WCTCEJYXC9U8" target="_blank" rel="noopener noreferrer" class="cert-card" data-cat="ai">
+                    <div class="cert-icon">☁️</div>
+                    <div class="cert-info">
+                        <h3>Introduction to Generative AI</h3>
+                        <p>Google Cloud · Coursera</p>
+                        <span class="cert-date">Dec 2023 · Verify ↗</span>
+                    </div>
+                </a>
+
+                <div class="cert-card" data-cat="core">
+                    <div class="cert-icon">🐍</div>
                     <div class="cert-info">
                         <h3>Python Programming Bootcamp</h3>
+                        <p>Open Weaver</p>
+                        <span class="cert-date">Nov 2023</span>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-cat="core">
+                    <div class="cert-icon">🌐</div>
+                    <div class="cert-info">
+                        <h3>HTML, CSS &amp; JavaScript Bootcamp</h3>
                         <p>Open Weaver</p>
                         <span class="cert-date">Nov 2023</span>
                     </div>
@@ -416,43 +770,54 @@
         </div>
     </section>
 
+    <!-- ── 07 CONTACT ──────────────────────────────────────── -->
     <section id="contact" class="section contact-section">
         <div class="section-inner">
-            <div class="contact-cta reveal-up">
-                <span class="section-tag contact-tag">05 — Say Hello</span>
-                <h2 class="contact-title">Let's Build<br>Something <span class="accent-text">Great</span></h2>
-                <p class="contact-desc">Open to internships, collaborations, and exciting projects. Drop me a message anytime.</p>
-                <a href="mailto:abdullahnasirrao7@gmail.com" class="btn-primary btn-large">
-                    Send a Message ✉
-                </a>
+            <div class="reveal-up">
+                <span class="section-tag contact-tag">07 — Let's Connect</span>
+                <h2 class="contact-title">Let's Build<br>Reliable <span class="accent-text">AI Systems</span></h2>
+                <p class="contact-desc">Graduating Dec 2026 in Computer Systems Engineering. Available for full-time AI/ML, Python Backend, and Software Engineering roles (Karachi, Islamabad, or Remote).</p>
+                <div class="contact-actions">
+                    <a href="mailto:abdullahnasirrao7@gmail.com" class="btn-primary btn-large">Send Email ✉</a>
+                    <button type="button" class="btn-copy" id="copyEmailBtn" data-email="abdullahnasirrao7@gmail.com">Copy Email</button>
+                </div>
             </div>
-            <div class="contact-links reveal-up" style="--delay:0.2s">
+
+            <div class="contact-links reveal-up" style="--delay:0.15s">
                 <a href="mailto:abdullahnasirrao7@gmail.com" class="contact-link">
-                    <span class="cl-icon">✉</span>
+                    <span class="cl-icon">✉️</span>
                     <div>
                         <small>Email</small>
                         <span>abdullahnasirrao7@gmail.com</span>
                     </div>
                     <span class="cl-arrow">↗</span>
                 </a>
-                <a href="https://www.linkedin.com/in/rao-abdullah-rajput" target="_blank" class="contact-link">
+                <a href="tel:+923192936615" class="contact-link">
+                    <span class="cl-icon">📞</span>
+                    <div>
+                        <small>Phone / WhatsApp</small>
+                        <span>+92 319 2936615</span>
+                    </div>
+                    <span class="cl-arrow">↗</span>
+                </a>
+                <a href="https://www.linkedin.com/in/rao-abdullah-rajput" target="_blank" rel="noopener noreferrer" class="contact-link">
                     <span class="cl-icon">💼</span>
                     <div>
                         <small>LinkedIn</small>
-                        <span>rao-abdullah-rajput</span>
+                        <span>linkedin.com/in/rao-abdullah-rajput</span>
                     </div>
                     <span class="cl-arrow">↗</span>
                 </a>
-                <a href="https://github.com/RaoAbdullah" target="_blank" class="contact-link">
+                <a href="https://github.com/RaoAbullah" target="_blank" rel="noopener noreferrer" class="contact-link">
                     <span class="cl-icon">🐙</span>
                     <div>
                         <small>GitHub</small>
-                        <span>RaoAbdullah</span>
+                        <span>github.com/RaoAbullah</span>
                     </div>
                     <span class="cl-arrow">↗</span>
                 </a>
-                <a href="https://www.facebook.com/raoabdullah.nasir.9?mibextid=ZbWKwL" target="_blank" class="contact-link">
-                    <span class="cl-icon">📘</span>
+                <a href="https://www.facebook.com/raoabdullah.nasir.9?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    <span class="cl-icon">🌐</span>
                     <div>
                         <small>Facebook</small>
                         <span>Rao Abdullah Nasir</span>
@@ -465,8 +830,8 @@
 
     <footer class="footer">
         <div class="footer-inner">
-            <span class="nav-logo">Portfolio<span class="dot">.</span></span>
-            <p>© 2026 Rao Abdullah Nasir. All rights reserved.</p>
+            <span class="nav-logo">Rao<span class="dot">.</span></span>
+            <p>© 2026 Rao Abdullah Nasir · Jamshoro, Pakistan · GitHub Pages Ready</p>
             <a href="#hero" class="back-top">Back to top ↑</a>
         </div>
     </footer>

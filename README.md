@@ -6,17 +6,22 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/)
 [![GitHub Pages](https://img.shields.io/badge/Hosted_on-GitHub_Pages-222222?style=for-the-badge&logo=github)](https://pages.github.com/)
 
-**RaoAbdullah.github.io** is the personal engineering portfolio of **Rao Abdullah Nasir**, Computer Engineering senior at Mehran University of Engineering & Technology (MUET), Jamshoro (Class of December 2026). Designed from scratch with modern responsive web standards, it showcases academic coursework, professional software engineering internships, machine learning research, and open-source contributions.
+**RaoAbdullah.github.io** is the personal engineering portfolio of **Rao Abdullah Nasir**, B.E. Computer Systems Engineering graduate (Dec 2026) from Mehran University of Engineering & Technology (MUET), Jamshoro. Deployed natively via GitHub Pages using 100% static, responsive HTML5, CSS3, and ES6+ JavaScript.
 
 ---
 
-## 📌 Project Overview
+## 📌 Portfolio Sections & Verified Content
 
-The portfolio serves as an interactive hub for recruiters, collaborators, and engineering teams to explore:
-* **Academic Background & Degree:** B.E. in Computer Engineering from MUET Jamshoro.
-* **Internship Experience:** Work delivered during an AI SaaS Product Internship at Technologia Solutions LLC.
-* **Featured Projects:** Deep Learning, Geospatial Satellite AI, Systems Programming, and Full-Stack Web Applications.
-* **Verified Certifications:** Professional credentials spanning Artificial Intelligence, Python, and Digital Logic Design.
+* **Hero & Executive Summary:** Formal portrait (`assets/profile.jpg`), animated KPI counters (**5 Internships**, **17 Certifications**, **Top 300 of 16,000+**, **654 Automated Tests**), rotating role banner, and marquee tech strip.
+* **National Honors & Academic Distinctions:**
+  * **Alibaba Cloud AI Hackathon Pakistan 2026:** National Finalist (**Top 300 / 16,000+ teams**; NASTP Karachi & Pak-China Friendship Centre, Islamabad; ID `KHI-03OCT26-P00824-4`).
+  * **MUET CSE Final Year Project (STAFDRS):** **2nd Position in Entire Batch & Department** (Dec 2026).
+  * **Google AI Seekho 2026 Hackathon:** **11th Position Nationwide** & Regional Shortlist.
+  * **DecentraSec × ScholarMark × ACM Symposium:** Scholarly Presentation on **GuardPulse** (UN SDG 13).
+* **Experience Timeline (5 Internships):** Reverse-chronological industry timeline (`SoloGenAI Pvt. Ltd.`, `Decode Lab.tech`, `Qwetrum Technologies`, `Technologia Solutions LLC`, `MUET Electronic Engineering`).
+* **Featured Flagship Systems (`index.html`) & 22-Project Archive (`projects.html`):** Full showcase of **STAFDRS**, **Tadbeer AI 2.0**, **RaftFS**, **PrepMaster**, **GuardPulse**, **Heart Disease Predictor**, web services, networking/DSP, and hardware builds with interactive category filters.
+* **Academic Record & GPA Trajectory:** MUET B.E. Computer Systems Engineering (`3.21 / 4.00` CGPA, `117 credits`, `0 failures`, `Sem 6: 3.47`, `Sem 7: 3.44`) with pure CSS 7-semester bar chart.
+* **Filterable 17-Certification Vault:** Category filters covering AI & Cloud, Hackathons & Research, Internships, and Core Engineering (including **Google AI Essentials Specialization** and Coursera verification links).
 
 ---
 
@@ -25,57 +30,25 @@ The portfolio serves as an interactive hub for recruiters, collaborators, and en
 ```mermaid
 flowchart TD
     subgraph Landing ["index.html - Main Hub"]
-        LOADER["Page Loader"]
-        HERO["Hero Section"]
-        EDU["Education Section"]
-        SKILLS["Skills Section"]
-        FEAT["Featured Projects"]
-        CERTS["Certifications Showcase"]
-        CONTACT["Contact & Social"]
-        LOADER --> HERO
-        HERO --> EDU
-        EDU --> SKILLS
-        SKILLS --> FEAT
-        FEAT --> CERTS
-        CERTS --> CONTACT
+        HERO["Hero + Portrait + KPIs"]
+        HONORS["01. National Honors & Distinctions"]
+        EXP["02. 5-Internship Timeline"]
+        FEAT["03. Featured Flagship Systems"]
+        SKILLS["04. Technical Skills Matrix"]
+        EDU["05. Education & 7-Sem GPA Chart"]
+        CERTS["06. Filterable 17 Certifications"]
+        CONTACT["07. Contact & Copy Email"]
+        HERO --> HONORS --> EXP --> FEAT --> SKILLS --> EDU --> CERTS --> CONTACT
     end
 
     subgraph Catalog ["projects.html - Full Library"]
-        CAT_HERO["Showcase Header"]
-        ALL_PROJECTS["Categorized Project Cards"]
-        CAT_HERO --> ALL_PROJECTS
+        FILTERS["Domain Filters: AI / Systems / Web / Hardware"]
+        ALL_PROJECTS["22 Categorized Projects"]
+        FILTERS --> ALL_PROJECTS
     end
 
-    subgraph Styling ["Design & Interactions"]
-        THEME["Theme Engine (Light & Dark)"]
-        ANIM["Scroll Reveal Animations"]
-        THEME --> Landing
-    ANIM --> Landing
-        THEME --> Catalog
-    ANIM --> Catalog
-    end
-
-    HERO --> Catalog
+    FEAT --> Catalog
 ```
-
----
-
-## 🌟 Key Features
-
-* **Multi-Page Web Architecture:**
-  * `index.html`: Curated executive overview highlighting core achievements and featured projects.
-  * `projects.html`: Comprehensive repository catalog categorizing software, machine learning, web, and hardware builds.
-* **Dynamic Dark / Light Theme Engine:**
-  * One-click theme toggle switching CSS custom variables (`--bg`, `--text`, `--accent`, `--card-bg`).
-  * Persists user theme preference across page visits.
-* **Modern Visual & Interactive Aesthetics:**
-  * Custom typographic hierarchy featuring Google Fonts: **Syne** (bold geometric headings), **DM Sans** (readable body text), and **JetBrains Mono** (technical badges and metrics).
-  * Animated character-by-character page loader (`R-a-o-.-A-b-d-u-l-l-a-h`).
-  * Floating dynamic radial color blobs and subtle analog film noise texture.
-  * Reveal-on-scroll animations using CSS cubic-bezier timing.
-* **Direct Communication Channels:**
-  * Direct email trigger (`mailto:abdullahnasirrao7@gmail.com`).
-  * Verified links to LinkedIn, GitHub, and social channels.
 
 ---
 
@@ -83,28 +56,26 @@ flowchart TD
 
 ```text
 RaoAbdullah.github.io/
-├── index.html                 # Main landing page (Hero, Education, Skills, Featured Work, Contact)
-├── projects.html              # Full project catalog library
-├── script.js                  # Theme switcher, scroll observer, loader, and mobile menu logic
-├── style.css                  # Universal stylesheet, theme variables, glassmorphism, animations
-├── profile-pic (21).jpeg      # Profile portrait photography
-└── README.md                  # Comprehensive project documentation
+├── .nojekyll                  # Ensures clean static serving on GitHub Pages
+├── index.html                 # Main landing page
+├── projects.html              # Interactive filterable library of 22 projects
+├── script.js                  # Theme toggle, role rotator, counters, filters & copy email
+├── style.css                  # Editorial brutalist-minimal design tokens & responsive grids
+├── assets/
+│   └── profile.jpg            # Portrait photography
+└── README.md                  # Portfolio documentation
 ```
 
 ---
 
 ## 🚀 Local Development
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/RaoAbullah/RaoAbdullah.github.io.git
-   cd RaoAbdullah.github.io
-   ```
-2. Open `index.html` directly in your browser, or start a local server:
-   ```bash
-   python -m http.server 8000
-   ```
-3. Navigate to `http://localhost:8000` in your web browser.
+```bash
+git clone https://github.com/RaoAbullah/RaoAbdullah.github.io.git
+cd RaoAbdullah.github.io
+python -m http.server 8000
+```
+Open `http://localhost:8000` in your browser.
 
 ---
 
