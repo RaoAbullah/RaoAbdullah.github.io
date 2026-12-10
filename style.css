@@ -229,6 +229,35 @@ img { display: block; max-width: 100%; }
 
 [data-theme="dark"] .toggle-thumb { transform: translateX(25px); }
 
+/* ── Sound FX Toggle ───────────────────────────────────── */
+.sound-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--text);
+    background: var(--bg-alt);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    padding: 6px 12px;
+    cursor: pointer;
+    transition: all var(--transition);
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.sound-toggle:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.sound-toggle.muted {
+    color: var(--text-muted);
+    opacity: 0.75;
+}
+
 /* ── Hamburger ─────────────────────────────────────────── */
 .nav-hamburger {
     display: none;
@@ -1564,6 +1593,54 @@ img { display: block; max-width: 100%; }
     .profile-frame, .profile-img { width: 175px; height: 175px; }
     .hero-stats { grid-template-columns: repeat(2, 1fr); }
     .edu-card, .flagship-card, .honor-card, .skill-group { padding: 22px; }
+}
+
+/* ── 3D Canvas, Perspective Tilt & Specular Glare ──────── */
+#hero3dCanvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.hero-visual,
+.honors-grid,
+.flagship-grid,
+.project-gallery,
+.skills-grid {
+    perspective: 1100px;
+}
+
+.tilt-card {
+    transform-style: preserve-3d;
+    will-change: transform;
+    position: relative;
+    overflow: hidden;
+}
+
+.profile-frame.tilt-card {
+    overflow: visible;
+}
+
+.profile-frame .card-glare {
+    border-radius: 50%;
+    z-index: 4;
+}
+
+.card-glare {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    z-index: 3;
+}
+
+.tilt-card:hover .card-glare {
+    opacity: 1;
 }
 
 ::selection { background: var(--accent); color: white; }

@@ -32,6 +32,7 @@
                 <li><a href="#contact">Contact</a></li>
                 <li><a href="projects.html" class="nav-pill">All 20+ Projects ↗</a></li>
             </ul>
+            <button class="sound-toggle" id="soundToggle" aria-label="Toggle UI sound effects" title="Toggle UI Sound Effects">🔊 SFX</button>
             <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark or light theme" title="Switch Theme">
                 <span class="toggle-track">
                     <span class="toggle-icon sun">☀</span>
@@ -60,6 +61,7 @@
     <!-- ── HERO ────────────────────────────────────────────── -->
     <section id="hero" class="hero">
         <div class="hero-bg">
+            <canvas id="hero3dCanvas" aria-hidden="true"></canvas>
             <div class="blob blob-1"></div>
             <div class="blob blob-2"></div>
             <div class="blob blob-3"></div>
@@ -84,6 +86,7 @@
                 <div class="hero-cta reveal-up" style="--delay:0.3s">
                     <a href="#projects" class="btn-primary">Explore Flagship Work</a>
                     <a href="#contact" class="btn-ghost">Get In Touch</a>
+                    <button type="button" class="btn-ghost" id="pulse3dBtn">Pulse 3D Grid ✦</button>
                     <a href="https://github.com/RaoAbullah" target="_blank" rel="noopener noreferrer" class="btn-ghost">GitHub ↗</a>
                 </div>
             </div>
