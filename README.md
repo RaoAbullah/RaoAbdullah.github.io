@@ -19,7 +19,8 @@
   * **Google AI Seekho 2026 Hackathon:** **11th Position Nationwide** & Regional Shortlist.
   * **DecentraSec × ScholarMark × ACM Symposium:** Scholarly Presentation on **GuardPulse** (UN SDG 13).
 * **Experience Timeline (5 Internships):** Reverse-chronological industry timeline (`SoloGenAI Pvt. Ltd.`, `Decode Lab.tech`, `Qwetrum Technologies`, `Technologia Solutions LLC`, `MUET Electronic Engineering`).
-* **Featured Flagship Systems (`index.html`) & 22-Project Archive (`projects.html`):** Full showcase of **STAFDRS**, **Tadbeer AI 2.0**, **RaftFS**, **PrepMaster**, **GuardPulse**, **Heart Disease Predictor**, web services, networking/DSP, and hardware builds with interactive category filters.
+* **Featured Flagship Systems (`index.html`) & 23-Project Archive (`projects.html`):** Full showcase of **STAFDRS**, **Tadbeer AI 2.0**, **RaftFS**, **Decentralized Academic Credential Verification System (Blockchain CS491 CEP)**, **PrepMaster**, **GuardPulse**, **Heart Disease Predictor**, web services, networking/DSP, and hardware builds with interactive category filters.
+* **Interactive 3D & Synthesized Web Audio FX:** Real-time 3D spatial neural constellation `<canvas>`, cursor-tracked 3D card tilt + specular glare, and lightweight browser Web Audio synthesizer (`🔊 SFX` / `🔇 Muted` toggle).
 * **Academic Record & GPA Trajectory:** MUET B.E. Computer Systems Engineering (`3.21 / 4.00` CGPA, `117 credits`, `0 failures`, `Sem 6: 3.47`, `Sem 7: 3.44`) with pure CSS 7-semester bar chart.
 * **Filterable 17-Certification Vault:** Category filters covering AI & Cloud, Hackathons & Research, Internships, and Core Engineering (including **Google AI Essentials Specialization** and Coursera verification links).
 
@@ -42,8 +43,8 @@ flowchart TD
     end
 
     subgraph Catalog ["projects.html - Full Library"]
-        FILTERS["Domain Filters: AI / Systems / Web / Hardware"]
-        ALL_PROJECTS["22 Categorized Projects"]
+        FILTERS["Domain Filters: AI / Systems & Blockchain / Web / Hardware"]
+        ALL_PROJECTS["23 Categorized Projects"]
         FILTERS --> ALL_PROJECTS
     end
 
